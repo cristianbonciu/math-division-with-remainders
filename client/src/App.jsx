@@ -146,13 +146,13 @@ console.log("Number 2 ist: " + inputNumber.number2 + ", Number 3 ist: " + inputN
           <div className='container bg-green-200'>
             <table class="text-left w-full">
               <thead class="bg-black flex text-white w-full">
-                <tr class="flex w-full mb-6">
-                  <th class="p-6 w-1/6 text-center">Nummer</th>
-                  <th class="p-6 w-1/6 text-center"></th>
-                  <th class="p-6 w-1/6 text-center">Divisior</th>
-                  <th class="p-6 w-1/6 text-center"></th>
-                  <th class="p-6 w-1/6 text-center">Ergebnis</th>
-                  <th class="p-6 w-1/6 text-center">Rest</th>
+                <tr class="flex w-full mb-2">
+                  <th class="p-2 w-1/6 text-center">Nummer</th>
+                  <th class="p-2 w-1/6 text-center"></th>
+                  <th class="p-2 w-1/6 text-center">Divisior</th>
+                  <th class="p-2 w-1/6 text-center"></th>
+                  <th class="p-2 w-1/6 text-center">Ergebnis</th>
+                  <th class="p-2 w-1/6 text-center">Rest</th>
                 </tr>
 		          </thead>
               <tbody>
